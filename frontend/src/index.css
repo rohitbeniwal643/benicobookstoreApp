@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Your global custom styles --- */
+body {
+            /* text black */
+    color: rgb(246, 179, 179);
+    background-color: ;
+}
